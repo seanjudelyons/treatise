@@ -1,7 +1,5 @@
 # Treatise
 
-Essays by Sean Jude Lyons.
-
 | Essay | Co-author |
 | --- | --- |
 | [Is AI as intelligent as we are led to believe?](./essays/is-ai-as-intelligent-as-we-are-led-to-believe/) | ChatGPT |
