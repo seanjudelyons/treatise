@@ -1,5 +1,7 @@
 # Is There a Good Life? Why Ephemeral Pleasures Make Us Less
 
+*By Sean Jude Lyons · Co-authored by Claude*
+
 ## The Nature of Death
 
 Death renders everything both meaningless and yet meaningful by the end of a person's life. 
